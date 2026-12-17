@@ -3,9 +3,9 @@ message: "If you use this result, these data or these tools, please cite them as
 title: "One heat-flow bound for every holomorphic newform of trivial character: the de Bruijn-Newman constant is at most 0.4921"
 authors:
   - name: "Moki & Julio"
-version: "1.0"
+version: "1.0.1"
 date-released: "2026-12-17"
-# DOI-PENDING: add the line  doi: "10.5281/zenodo.<concept id>"  here once Zenodo mints it
+doi: "10.5281/zenodo.25314965"
 license: CC-BY-4.0
 repository-code: "https://github.com/Hashirama1337s/debruijn-newman-every-newform"
 keywords:

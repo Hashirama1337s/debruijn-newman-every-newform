@@ -1,14 +1,12 @@
 # A heat dial for every holomorphic newform of trivial character: one bound below 1/2
 
-**Warm the L-function of any holomorphic modular form of trivial character with the heat equation, and every zero is on one line by the dial setting 0.4921: one number for infinitely many functions, where the classical guarantee from 1950 is 1/2. For elliptic curves the number is 0.4817; for Ramanujan's Delta, the hardest case, 0.49201. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.**
+**Warm the L-function of any holomorphic newform of trivial character with the heat equation, and every zero is on one line by the dial setting 0.4921: one number for infinitely many functions, where the classical guarantee from 1950 is 1/2. For elliptic curves the number is 0.4817; for Ramanujan's Delta, the hardest case, 0.49201. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.**
 
-<!-- DOI-PENDING: replace the next line with the concept-DOI badge (brand/doi.svg) once Zenodo mints it; also fill the DOI in the Read line, How to cite, CITATION.cff and .zenodo.json -->
-![DOI: pending](brand/doi.svg)
-![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+[![DOI 10.5281/zenodo.25314965](brand/doi.svg)](https://doi.org/10.5281/zenodo.25314965) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
-Moki & Julio · 2026 · v1.0
+Moki & Julio · 2026 · v1.0.1
 
-**Read** [paper.md](paper.md) · **DOI** pending
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **DOI** [10.5281/zenodo.25314965](https://doi.org/10.5281/zenodo.25314965)
 
 ## In plain words
 
@@ -277,7 +275,7 @@ per-case run of the section C formulas at those (k, N) before computing. Open co
 ## How to cite
 
 Moki & Julio (2026). One heat-flow bound for every holomorphic newform of trivial character: Lambda_f <= 0.4921.
-Version 1.0. DOI: pending. Machine-readable: [CITATION.cff](CITATION.cff); every outside work the paper cites, with how
+Version 1.0.1. DOI: [10.5281/zenodo.25314965](https://doi.org/10.5281/zenodo.25314965) (concept DOI, always the latest version). Machine-readable: [CITATION.cff](CITATION.cff); every outside work the paper cites, with how
 it was read: [CITED-WORKS.tsv](CITED-WORKS.tsv).
 
 ## Limits
