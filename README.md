@@ -138,6 +138,9 @@ from rounding the bounds to five decimals. This is a first uniform bound for hol
 - **Not the framing of the problem.** Xiao-Jun Yang (Int. J. Geom. Methods Mod. Phys. 2024, DOI
   10.1142/s0219887824503079, and related papers) posed the heat deformation for Hasse-Weil and Ramanujan L-functions as
   open problems; read at abstract level, no bound is given there.
+- **Not settled by an outside claim.** X.-J. Yang (arXiv:1811.02418, read at abstract level) states a proof of the Riemann
+  hypothesis for the Ramanujan zeta function; we found no independent check or acceptance of it. If it holds,
+  Lambda_Delta <= 0 and the Delta line here is superseded; the bound for every other newform is unaffected.
 - **No lower bound.** 0 <= Lambda_f is Dobner's theorem (arXiv:2005.05142); it is not used and not reproved here.
 - **Not a statement about the Riemann hypothesis.** Proofs of the generalised Riemann hypothesis (read at abstract
   level) announced in 2026 in preprints for Dedekind zeta and finite-order Hecke
@@ -292,7 +295,7 @@ it was read: [CITED-WORKS.tsv](CITED-WORKS.tsv).
   a rerun of the full evidence bar takes about an hour and is not part of the quick reproduce.
 - Method: the proof, the computation specs, the instruments, the independent recomputations and the referee rounds were
   done by the authors with AI assistance, under pass/fail bars sealed before each run; checked by internal hostile
-  referee rounds and three independent second implementations; not yet reviewed by a human expert.
+  referee rounds and three independent second implementations (none fully blind; exposures disclosed in paper.md); not yet reviewed by a human expert.
 
 ## License
 

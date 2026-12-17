@@ -91,6 +91,7 @@ This is a first uniform bound for holomorphic newforms of trivial character (deg
 - **Not the contraction method.** The collective-contraction step, the bridge and the landing formula are Planat's (arXiv:2609.37164, a preprint); our versions are reproofs at the rigor needed here. The degree-1
   template (real Dirichlet characters, 0.49330) is Murphy's (Zenodo record 23931764, read at abstract level). The strict-strip argument is in Freire et al., arXiv:2610.27343, whose results are upper bounds for real primitive Dirichlet characters (degree 1).
 - **Not the framing of the problem.** Xiao-Jun Yang (Int. J. Geom. Methods Mod. Phys. 2024, DOI 10.1142/s0219887824503079, and related papers) posed the heat deformation for Hasse-Weil and Ramanujan L-functions as open problems; read at abstract level, no bound is given there.
+- **Not settled by an outside claim.** X.-J. Yang (arXiv:1811.02418, read at abstract level) states a proof of the Riemann hypothesis for the Ramanujan zeta function; we found no independent check or acceptance of it. If it holds, Lambda_Delta <= 0 and the Delta line here is superseded; the bound for every other newform is unaffected.
 - **No lower bound.** 0 <= Lambda_f is Dobner's theorem (arXiv:2005.05142); it is not used and not reproved here.
 - **Not a statement about the Riemann hypothesis.** Proofs of the generalised Riemann hypothesis (read at abstract level) announced in 2026 in preprints for Dedekind zeta and finite-order Hecke L-functions (Liu, arXiv:2612.00545, 2612.21460)
   do not reach newforms of weight >= 2. If one did, Lambda_f = 0 would follow and this bound would be superseded.
@@ -455,7 +456,7 @@ These margins come only from rounding the thresholds to five decimals; the certi
 
 ### C5. Independent checkers
 
-Three blind second implementations, each working from the written definitions only, forbidden from reading the first seat's code and results (the all-weight seat saw hand values before computing; disclosed). Their reports open with a disclosure of what they saw.
+Three independent second implementations, each working from the written definitions and forbidden from reading the first seat's code and result files. None was fully blind, and each disclosed what it saw: the weight-2 evidence seat saw no target values; the weight-2 constants seat saw the sealed thresholds and canaries; the all-weight seat read the certified weight-2 constants (in the lemma text) and the hand c-values before computing. Their reports open with a disclosure of what they saw.
 
 | seat | covers | formulation | agreement | report sha256 |
 |---|---|---|---|---|
