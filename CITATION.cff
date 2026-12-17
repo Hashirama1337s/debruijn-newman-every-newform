@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this result, these data or these tools, please cite them as below. Text, data and figures: CC BY 4.0. Code (uni/, cert/, tools/, figures/make_figures.py): MIT."
+title: "One heat-flow bound for every holomorphic newform of trivial character: the de Bruijn-Newman constant is at most 0.4921"
+authors:
+  - name: "Moki & Julio"
+version: "1.0"
+date-released: "2026-12-17"
+# DOI-PENDING: add the line  doi: "10.5281/zenodo.<concept id>"  here once Zenodo mints it
+license: CC-BY-4.0
+repository-code: "https://github.com/Hashirama1337s/debruijn-newman-every-newform"
+keywords:
+  - de Bruijn-Newman constant
+  - heat flow
+  - modular forms
+  - holomorphic newforms
+  - L-functions
+  - elliptic curves
+  - Ramanujan Delta function
+  - zeros of L-functions
+  - Riemann hypothesis
+  - certified computation
+  - interval arithmetic
+  - pre-registered tests
+abstract: >-
+  For every holomorphic newform f of even weight k >= 2, any level N and trivial character, of either root number, the
+  de Bruijn-Newman constant of L(s, f) satisfies Lambda_f <= c(k, N) = log(1 + 2 G0)/(4 G0) with
+  G0 = (log Q + psi(9 + (k-1)/2) - 0.01)/34 - 1/144 and Q = sqrt(N)/(2 pi), in the scale where de Bruijn's 1950 bound is
+  1/2. The bound decreases in k and N, so Lambda_f <= 0.4921 for all such f, Lambda_Delta <= 0.49201 for Ramanujan's
+  Delta (the worst case) and Lambda_E <= 0.4817 for every elliptic curve over Q. The proof follows the highest
+  off-axis zero by a collective-contraction inequality and bounds an off-zero logarithmic derivative at height 17 from
+  below using only the Gamma factor, the conductor and Deligne's bound; three error constants are certified once by
+  ball arithmetic and serve every weight by monotonicity, six cases are certified, and every weight k >= 12 follows
+  from Delta by a written argument. All computations ran under pass/fail bars sealed before the runs and were
+  reproduced by independent second implementations. Not yet reviewed by a human expert.

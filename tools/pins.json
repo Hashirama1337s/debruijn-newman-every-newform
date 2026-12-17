@@ -1,0 +1,169 @@
+{
+ "note": "Pins of the shipped lab files: sha256 of the lab original (restored bytes for path-patched copies). Where a file is listed in CERTIFICATE-ALLK (paper, section C), the pin equals that entry.",
+ "pins": [
+  {
+   "path": "uni/unif0/BAR-UNIF0.md",
+   "sha256": "02d22c864a78d78d870033aa5a7eea79fe35adddf4439812c831a20e6b2ef0ab",
+   "source": "sealed bar; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "1b17997b2b"
+  },
+  {
+   "path": "uni/unif0/gen_sealed_unif0.py",
+   "sha256": "6ce03490a0af2b38323d09566c5750c502755270d0cc55d4fb554c840e8d0b98",
+   "source": "sealed with the bar; sha256 of the lab file at staging",
+   "seal_id": "1b17997b2b"
+  },
+  {
+   "path": "uni/unif0/points_unif0.json",
+   "sha256": "f8a646b4fce83c8ffc27fce3c7fb9bd870d3f216e52721e3e6c7fa5e94190360",
+   "source": "sealed with the bar; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "1b17997b2b"
+  },
+  {
+   "path": "uni/unif0/points_unif0_plant.json",
+   "sha256": "c38bccd236316ee515258dd302845019282946dea3f022084a0872fbabf49ec6",
+   "source": "sealed with the bar; sha256 of the lab file at staging",
+   "seal_id": "1b17997b2b"
+  },
+  {
+   "path": "uni/unif0/verdict_unif0.py",
+   "sha256": "2e17c514f47613b48ee850e26c9954ac6ccd8578f5fbe92352e87d5d7e43dc74",
+   "source": "sealed scorer; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "1b17997b2b"
+  },
+  {
+   "path": "uni/unif0/results_unif0.json",
+   "sha256": "9f93c1fd2f9925ecd12ae6ba7378aa6d8c935f44d6a15f9d6471945f90e75071",
+   "source": "result file (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/unif0/results_unif0_plant.json",
+   "sha256": "3209b3a182c197f71ee95d1f85da0af8ab0a4bf03f1377a6dace268b08a33aca",
+   "source": "result file (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/unif0/verdict_unif0.json",
+   "sha256": "a2483d7438f297ef893823a054df7127a4127d652c990edb4f5e65fe6a439fc9",
+   "source": "verdict file (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/build2/certify_pull.py",
+   "sha256": "ecb3dcc936100e7a8c216968b33f6ff0ec268b409156db6c4ad1bed5b1ac6e2a",
+   "source": "instrument pinned in the scorer (INSTRUMENT_SHA); equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "1b17997b2b"
+  },
+  {
+   "path": "cert/cert_core_ec.py",
+   "sha256": "6657436467dab218fe9464a6b198590fe47d887b6b9175aad7b458b28a6e901d",
+   "source": "kernel imported by certify_pull.py (certificate section 3); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/cc/BAR-CC.md",
+   "sha256": "ffbc928ce18170c7d27f19509380cd4f0aff03aa903c55c333e5c35741a1d6c6",
+   "source": "sealed bar; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "0cd958b9d1"
+  },
+  {
+   "path": "uni/cc/CC-SPEC-sealed.md",
+   "sha256": "40a43c57a8f382aa38c6aed2fb04f94c35c17efecd72291ed4c9c03dced51c8f",
+   "source": "sealed spec; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "0cd958b9d1"
+  },
+  {
+   "path": "uni/cc/verdict_cc.py",
+   "sha256": "c9f2c14ec6fa771db1ee46a769df1769649d0e5eed8a8052e99ab1e04908e6a3",
+   "source": "sealed scorer; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "0cd958b9d1"
+  },
+  {
+   "path": "uni/cc/cc_run.py",
+   "sha256": "cff0af90adfa0d6ecda2efe8e19644a640ac5d343364c5c081961cc4e1e0678d",
+   "source": "instrument, pinned after the bar and before the scored run; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "0cd958b9d1"
+  },
+  {
+   "path": "uni/cc/cc_results.json",
+   "sha256": "54ecb08ce7e3b9b8f1a50480ad6c50a475a77b816ed12250577d79cbfea2ee90",
+   "source": "result file (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/cc/verdict_cc.json",
+   "sha256": "f14f3d76a24547b31aa066dc80c812bda64ba1869e49539aa917ed5bb9cd333d",
+   "source": "verdict file (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/cc/cc_controls.json",
+   "sha256": "1d568a8e38158a831d66b3d44eb37dec291516afcd5b32cdffff8a571c3ce138",
+   "source": "control run (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/cc/cc_results_PLANT.json",
+   "sha256": "b9472907679e3f8327d6df9630f492ca78da7e4d2031dfaa8216b81813b5b7eb",
+   "source": "planted-error run (sha256 of the lab file at staging); sha256 of the lab file at staging"
+  },
+  {
+   "path": "uni/cc_allk/BAR-ALLK.md",
+   "sha256": "3a985d7cb234a1093f99c297f7ffac15b4188bd1806a9ab0dc5fb78ed97ad4fc",
+   "source": "sealed bar; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "4dc6ea6148"
+  },
+  {
+   "path": "uni/cc_allk/CC-SPEC-ALLK-sealed.md",
+   "sha256": "b272b575ce8de31dc4164bd3483e93e9d56b66b6f3b9d0b480e89d2b63e5b7a6",
+   "source": "sealed spec; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "4dc6ea6148"
+  },
+  {
+   "path": "uni/cc_allk/verdict_allk.py",
+   "sha256": "972f0a1c4e0f6708ead3e48de887ff706e0856be71f49ce78fe79dbd06e11211",
+   "source": "sealed scorer; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "4dc6ea6148"
+  },
+  {
+   "path": "uni/cc_allk/cc_allk_run.py",
+   "sha256": "d6619cd1db4e0b1309eb6cbe5c93ac645ce6091528652850628c799138a75d0c",
+   "source": "instrument, pinned after the bar and before the scored run; equals CERTIFICATE-ALLK sections 2-5",
+   "seal_id": "4dc6ea6148"
+  },
+  {
+   "path": "uni/cc_allk/allk_results.json",
+   "sha256": "be8239831e1286f15331cb0bcdbcb0d81ec18b06f084165879af7ea89c89f9c0",
+   "source": "result file (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/cc_allk/verdict_allk.json",
+   "sha256": "fd7ae570c23dc6dffe09d1b01241289934a8353c2f178212ba22528fcf3a76d5",
+   "source": "verdict file (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/cc_allk/allk_controls.json",
+   "sha256": "906f3dd92628c47be762b66460030862c339e04cf086fb61472645af63c1dbed",
+   "source": "control run (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/cc_allk/allk_controls_PLANT.json",
+   "sha256": "08ffd0bace346e89575e1de4e5f5fd6ffd55d2a70d7e998f200a96c699eed135",
+   "source": "planted-error control run (certificate section 4); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/seatB_unif0/REPORT.md",
+   "sha256": "810d4800a3709ee6ee2f02e6fb5089228352d14e7ebd0c2c6ce2900631e6d6a3",
+   "source": "independent seat report (certificate section 5); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/seatB_cc/REPORT.md",
+   "sha256": "6b04d43e59fe69a7b72050f9428494d99b36b1119812f961e1623c2c4c02f999",
+   "source": "independent seat report (certificate section 5); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/seatB_allk/REPORT.md",
+   "sha256": "f4ff42db5bf0817b6d3dfb8f118ce2fd398f292e263c599043a0935b4a28ff7c",
+   "source": "independent seat report (certificate section 5); equals CERTIFICATE-ALLK sections 2-5"
+  },
+  {
+   "path": "uni/seatB_allk/part3_delta.json",
+   "sha256": "bb3c3da36ca0aa87a4dbcd6d8b6edb9cbbe55fbda8951bfc3051f7753967b6bd",
+   "source": "independent seat output: Delta's true pull (sha256 of the lab file at staging); sha256 of the lab file at staging"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "instrument": "<LAB-JSON>\\build2\\certify_pull.py",
+ "instrument_sha256": "ecb3dcc936100e7a8c216968b33f6ff0ec268b409156db6c4ad1bed5b1ac6e2a",
+ "prec_bits": 128,
+ "plant_error": "drop_dirichlet_terms",
+ "results": [
+  {
+   "item": {
+    "mode": "pull",
+    "eta": 17,
+    "x": "0",
+    "tau": "0.25"
+   },
+   "status": "not certified",
+   "error": "NotCertified('kernel and Dirichlet balls disjoint: [0.79075736773016860752566271 +/- 5.71e-27] vs [0.789870904191 +/- 3.18e-13]')",
+   "traceback": "Traceback (most recent call last):\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 676, in main\n    r = dict(item=it, status=\"ok\", result=run_item(it, opts))\n                                          ^^^^^^^^^^^^^^^^^^\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 579, in run_item\n    raise NotCertified(\"kernel and Dirichlet balls disjoint: %s vs %s\" % (S(LK), S(LD)))\nNotCertified: kernel and Dirichlet balls disjoint: [0.79075736773016860752566271 +/- 5.71e-27] vs [0.789870904191 +/- 3.18e-13]\n",
+   "wall_s": 3.36,
+   "plant_error": "drop_dirichlet_terms"
+  },
+  {
+   "item": {
+    "mode": "pull",
+    "eta": 17,
+    "x": "100",
+    "tau": "0.25"
+   },
+   "status": "not certified",
+   "error": "NotCertified('kernel and Dirichlet balls disjoint: [1.64620285495458768584263049243887309 +/- 3.95e-36] vs [1.646925037673 +/- 1.88e-13]')",
+   "traceback": "Traceback (most recent call last):\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 676, in main\n    r = dict(item=it, status=\"ok\", result=run_item(it, opts))\n                                          ^^^^^^^^^^^^^^^^^^\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 579, in run_item\n    raise NotCertified(\"kernel and Dirichlet balls disjoint: %s vs %s\" % (S(LK), S(LD)))\nNotCertified: kernel and Dirichlet balls disjoint: [1.64620285495458768584263049243887309 +/- 3.95e-36] vs [1.646925037673 +/- 1.88e-13]\n",
+   "wall_s": 0.13,
+   "plant_error": "drop_dirichlet_terms"
+  },
+  {
+   "item": {
+    "mode": "pull",
+    "eta": 17,
+    "x": "200",
+    "tau": "0.25"
+   },
+   "status": "not certified",
+   "error": "NotCertified('kernel and Dirichlet balls disjoint: [1.986931298751156101165848398022559081 +/- 6.57e-37] vs [1.986279510120 +/- 3.44e-13]')",
+   "traceback": "Traceback (most recent call last):\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 676, in main\n    r = dict(item=it, status=\"ok\", result=run_item(it, opts))\n                                          ^^^^^^^^^^^^^^^^^^\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 579, in run_item\n    raise NotCertified(\"kernel and Dirichlet balls disjoint: %s vs %s\" % (S(LK), S(LD)))\nNotCertified: kernel and Dirichlet balls disjoint: [1.986931298751156101165848398022559081 +/- 6.57e-37] vs [1.986279510120 +/- 3.44e-13]\n",
+   "wall_s": 0.14,
+   "plant_error": "drop_dirichlet_terms"
+  },
+  {
+   "item": {
+    "mode": "pull",
+    "eta": 17,
+    "x": "300",
+    "tau": "0.25"
+   },
+   "status": "not certified",
+   "error": "NotCertified('kernel and Dirichlet balls disjoint: [2.186875034618191068197935967027024132 +/- 1.99e-37] vs [2.187489165452 +/- 4.03e-13]')",
+   "traceback": "Traceback (most recent call last):\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 676, in main\n    r = dict(item=it, status=\"ok\", result=run_item(it, opts))\n                                          ^^^^^^^^^^^^^^^^^^\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 579, in run_item\n    raise NotCertified(\"kernel and Dirichlet balls disjoint: %s vs %s\" % (S(LK), S(LD)))\nNotCertified: kernel and Dirichlet balls disjoint: [2.186875034618191068197935967027024132 +/- 1.99e-37] vs [2.187489165452 +/- 4.03e-13]\n",
+   "wall_s": 0.14,
+   "plant_error": "drop_dirichlet_terms"
+  },
+  {
+   "item": {
+    "mode": "pull",
+    "eta": 17,
+    "x": "400",
+    "tau": "0.25"
+   },
+   "status": "not certified",
+   "error": "NotCertified('kernel and Dirichlet balls disjoint: [2.331318927164477740349833264185294982 +/- 5.45e-37] vs [2.330742104522 +/- 5.27e-13]')",
+   "traceback": "Traceback (most recent call last):\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 676, in main\n    r = dict(item=it, status=\"ok\", result=run_item(it, opts))\n                                          ^^^^^^^^^^^^^^^^^^\n  File \"<LAB-JSON>\\build2\\certify_pull.py\", line 579, in run_item\n    raise NotCertified(\"kernel and Dirichlet balls disjoint: %s vs %s\" % (S(LK), S(LD)))\nNotCertified: kernel and Dirichlet balls disjoint: [2.331318927164477740349833264185294982 +/- 5.45e-37] vs [2.330742104522 +/- 5.27e-13]\n",
+   "wall_s": 0.13,
+   "plant_error": "drop_dirichlet_terms"
+  }
+ ]
+}

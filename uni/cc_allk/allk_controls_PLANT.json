@@ -1,0 +1,97 @@
+{
+ "instrument_sha256": "d6619cd1db4e0b1309eb6cbe5c93ac645ce6091528652850628c799138a75d0c",
+ "halfB": {
+  "B1_pass": true,
+  "B2_pass": false,
+  "B3_pass": true,
+  "B2_n_viol_per_a": {
+   "21/2": [
+    384,
+    384
+   ],
+   "23/2": [
+    384,
+    384
+   ],
+   "25/2": [
+    384,
+    384
+   ],
+   "27/2": [
+    384,
+    384
+   ],
+   "29/2": [
+    384,
+    384
+   ],
+   "61/2": [
+    0,
+    0
+   ],
+   "201/2": [
+    0,
+    0
+   ]
+  },
+  "flipped": true,
+  "expect": "B2 FAIL (B1 untouched: no EPS in B1)"
+ },
+ "noQ17": {
+  "A3_E_a1_rel_1e-30": false,
+  "A3_e_R_band": false,
+  "rel_E_a1": "[1.00 +/- 1.92e-5]",
+  "flipped": true,
+  "expect": "A.3 FAIL (E_a1 and e_R(2,11) scaled by Q11^17 ~ 1.9e-5)"
+ },
+ "noshift": {
+  "cases": {
+   "2,11": {
+    "P_planted": "[1.5588084 +/- 4.64e-8]",
+    "c_planted": "[0.48163517 +/- 3.28e-9]",
+    "C.5": true,
+    "C.6": true
+   },
+   "4,5": {
+    "P_planted": "[1.1645798 +/- 3.38e-8]",
+    "c_planted": "[0.48696071 +/- 3.43e-9]",
+    "C.5": true,
+    "C.6": false
+   },
+   "6,3": {
+    "P_planted": "[0.90916695 +/- 4.33e-9]",
+    "c_planted": "[0.49049553 +/- 1.13e-9]",
+    "C.5": true,
+    "C.6": false
+   },
+   "8,2": {
+    "P_planted": "[0.70643440 +/- 2.74e-10]",
+    "c_planted": "[0.49335031 +/- 2.30e-9]",
+    "C.5": true,
+    "C.6": false
+   },
+   "10,2": {
+    "P_planted": "[0.70643440 +/- 2.74e-10]",
+    "c_planted": "[0.49335031 +/- 2.30e-9]",
+    "C.5": true,
+    "C.6": false
+   },
+   "12,1": {
+    "P_planted": "[0.35986081 +/- 6.6e-12]",
+    "c_planted": "[0.49833463 +/- 5.00e-9]",
+    "C.5": true,
+    "C.6": false
+   }
+  },
+  "C6_fail_cases": [
+   "4,5",
+   "6,3",
+   "8,2",
+   "10,2",
+   "12,1"
+  ],
+  "flipped": true,
+  "expect": "C.6 FAIL for every k >= 4 (P drops by psi(a) - psi(19/2)); (2,11) unchanged"
+ },
+ "all_plants_flipped": true
+}

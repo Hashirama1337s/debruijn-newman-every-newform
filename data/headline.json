@@ -1,0 +1,362 @@
+{
+ "P_min": "0.80139",
+ "c_all_bound": "0.4921",
+ "cases": [
+  {
+   "N": 11,
+   "P": "1.5588084...",
+   "bound": "0.48164",
+   "cert": "0.481635173...",
+   "k": 2,
+   "margin": "4.8e-6"
+  },
+  {
+   "N": 5,
+   "P": "1.2698429...",
+   "bound": "0.48553",
+   "cert": "0.485523473...",
+   "k": 4,
+   "margin": "6.5e-6"
+  },
+  {
+   "N": 3,
+   "P": "1.1096682...",
+   "bound": "0.48772",
+   "cert": "0.487714949...",
+   "k": 6,
+   "margin": "5e-6"
+  },
+  {
+   "N": 2,
+   "P": "0.9938921...",
+   "bound": "0.48932",
+   "cert": "0.489315419...",
+   "k": 8,
+   "margin": "4.5e-6"
+  },
+  {
+   "N": 2,
+   "P": "1.0738921...",
+   "bound": "0.48821",
+   "cert": "0.488208025...",
+   "k": 10,
+   "margin": "1.9e-6"
+  },
+  {
+   "N": 1,
+   "P": "0.8013926...",
+   "bound": "0.49201",
+   "cert": "0.492007668...",
+   "k": 12,
+   "margin": "2.3e-6"
+  }
+ ],
+ "checks": [
+  {
+   "ball_upper": "0.48163517327364504591936465746001994595",
+   "kind": "upper bound",
+   "printed": "0.48164",
+   "source": "uni/cc_allk/allk_results.json cases.2,11.T_k",
+   "what": "c(2, 11) below its sealed threshold"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-9))",
+   "printed": "0.481635173...",
+   "source": "uni/cc_allk/allk_results.json cases.2,11.c",
+   "what": "c(2, 11) certified value"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "1.5588084...",
+   "source": "uni/cc_allk/allk_results.json cases.2,11.P",
+   "what": "P(2, 11)"
+  },
+  {
+   "ball_lower": "0.00000482672635495408063534253998005404",
+   "kind": "lower bound",
+   "printed": "4.8e-6",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "margin T - c(2, 11)"
+  },
+  {
+   "ball_upper": "0.48552347367399542777738208051578532492",
+   "kind": "upper bound",
+   "printed": "0.48553",
+   "source": "uni/cc_allk/allk_results.json cases.4,5.T_k",
+   "what": "c(4, 5) below its sealed threshold"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-9))",
+   "printed": "0.485523473...",
+   "source": "uni/cc_allk/allk_results.json cases.4,5.c",
+   "what": "c(4, 5) certified value"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "1.2698429...",
+   "source": "uni/cc_allk/allk_results.json cases.4,5.P",
+   "what": "P(4, 5)"
+  },
+  {
+   "ball_lower": "0.00000652632600457222261791948421467507",
+   "kind": "lower bound",
+   "printed": "6.5e-6",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "margin T - c(4, 5)"
+  },
+  {
+   "ball_upper": "0.48771494907381676703987009246139240187",
+   "kind": "upper bound",
+   "printed": "0.48772",
+   "source": "uni/cc_allk/allk_results.json cases.6,3.T_k",
+   "what": "c(6, 3) below its sealed threshold"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-9))",
+   "printed": "0.487714949...",
+   "source": "uni/cc_allk/allk_results.json cases.6,3.c",
+   "what": "c(6, 3) certified value"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "1.1096682...",
+   "source": "uni/cc_allk/allk_results.json cases.6,3.P",
+   "what": "P(6, 3)"
+  },
+  {
+   "ball_lower": "0.00000505092618323296012990753860759812",
+   "kind": "lower bound",
+   "printed": "5e-6",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "margin T - c(6, 3)"
+  },
+  {
+   "ball_upper": "0.48931541994833681171348256404761613293",
+   "kind": "upper bound",
+   "printed": "0.48932",
+   "source": "uni/cc_allk/allk_results.json cases.8,2.T_k",
+   "what": "c(8, 2) below its sealed threshold"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-9))",
+   "printed": "0.489315419...",
+   "source": "uni/cc_allk/allk_results.json cases.8,2.c",
+   "what": "c(8, 2) certified value"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "0.9938921...",
+   "source": "uni/cc_allk/allk_results.json cases.8,2.P",
+   "what": "P(8, 2)"
+  },
+  {
+   "ball_lower": "0.00000458005166318828651743595238386706",
+   "kind": "lower bound",
+   "printed": "4.5e-6",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "margin T - c(8, 2)"
+  },
+  {
+   "ball_upper": "0.48820802598951969456150258727672205379",
+   "kind": "upper bound",
+   "printed": "0.48821",
+   "source": "uni/cc_allk/allk_results.json cases.10,2.T_k",
+   "what": "c(10, 2) below its sealed threshold"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-9))",
+   "printed": "0.488208025...",
+   "source": "uni/cc_allk/allk_results.json cases.10,2.c",
+   "what": "c(10, 2) certified value"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "1.0738921...",
+   "source": "uni/cc_allk/allk_results.json cases.10,2.P",
+   "what": "P(10, 2)"
+  },
+  {
+   "ball_lower": "0.00000197401048030543849741272327794620",
+   "kind": "lower bound",
+   "printed": "1.9e-6",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "margin T - c(10, 2)"
+  },
+  {
+   "ball_upper": "0.49200766823303970650936919992874928176",
+   "kind": "upper bound",
+   "printed": "0.49201",
+   "source": "uni/cc_allk/allk_results.json cases.12,1.T_k",
+   "what": "c(12, 1) below its sealed threshold"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-9))",
+   "printed": "0.492007668...",
+   "source": "uni/cc_allk/allk_results.json cases.12,1.c",
+   "what": "c(12, 1) certified value"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "0.8013926...",
+   "source": "uni/cc_allk/allk_results.json cases.12,1.P",
+   "what": "P(12, 1)"
+  },
+  {
+   "ball_lower": "0.00000233176696029349063080007125071823",
+   "kind": "lower bound",
+   "printed": "2.3e-6",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "margin T - c(12, 1)"
+  },
+  {
+   "ball_upper": "0.49200766823303970650936919992874928176",
+   "kind": "upper bound",
+   "printed": "0.4921",
+   "source": "uni/cc_allk/allk_results.json c_all",
+   "what": "uniform bound over all cases"
+  },
+  {
+   "ball_upper": "0.49200766823303970650936919992874928176",
+   "kind": "upper bound",
+   "printed": "0.49201",
+   "source": "uni/cc_allk/allk_results.json c_all",
+   "what": "Delta (12, 1)"
+  },
+  {
+   "ball_upper": "0.48163517327364504591936465746001994595",
+   "kind": "upper bound",
+   "printed": "0.4817",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "elliptic curves (2, 11)"
+  },
+  {
+   "ball_lower": "0.00000197401048030543849741272327794620",
+   "kind": "lower bound",
+   "printed": "1.9e-6",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "smallest margin (k = 10)"
+  },
+  {
+   "ball_upper": "0.00343673712732322613100855571401434142",
+   "kind": "upper bound",
+   "printed": "0.0034368",
+   "source": "uni/cc/verdict_cc.json",
+   "what": "e_G"
+  },
+  {
+   "ball_upper": "0.00323455898090786670649345774053134959",
+   "kind": "upper bound",
+   "printed": "0.0032346",
+   "source": "uni/cc/verdict_cc.json",
+   "what": "e_D"
+  },
+  {
+   "ball_upper": "1.36872157102411257990631438098772557883",
+   "kind": "upper bound",
+   "printed": "1.37e-28",
+   "source": "uni/cc/verdict_cc.json",
+   "what": "e_R at weight 2"
+  },
+  {
+   "ball_upper": "1.73512688062562958809491751267055476112",
+   "kind": "upper bound",
+   "printed": "1.74e-23",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "e_R, all six cases"
+  },
+  {
+   "ball_upper": "0.00667129610823109283751936472335194730",
+   "kind": "upper bound",
+   "printed": "0.0066713",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "e_L = e_G + e_D + e_R, all six cases"
+  },
+  {
+   "ball_lower": "0.80139265893964063866385494300287399771",
+   "kind": "lower bound",
+   "printed": "0.80139",
+   "source": "uni/cc_allk/allk_results.json",
+   "what": "smallest pull P (Delta)"
+  },
+  {
+   "ball_lower": "0.00194645647108885349143492429",
+   "kind": "lower bound",
+   "printed": "0.0019464",
+   "source": "uni/unif0/verdict_unif0.json P2.d1",
+   "what": "UNIF0: minimum of true pull minus P, curve 11a"
+  },
+  {
+   "ball_lower": "-0.0025714813182",
+   "kind": "lower bound",
+   "printed": "-0.00258",
+   "source": "uni/unif0/verdict_unif0.json P5",
+   "what": "UNIF0: random sequences, minimum"
+  },
+  {
+   "ball_lower": "0.0006885335263277360007",
+   "kind": "lower bound",
+   "printed": "0.000688",
+   "source": "uni/seatB_allk/part3_delta.json 400_256.pts.0",
+   "what": "Delta: true pull minus P at x = 0"
+  },
+  {
+   "ball_lower": "0.0012864203825366365206",
+   "kind": "lower bound",
+   "printed": "0.001286",
+   "source": "uni/seatB_allk/part3_delta.json 400_256.pts.1",
+   "what": "Delta: true pull minus P at x = 1"
+  },
+  {
+   "ball_lower": "0.0060643311127667301352",
+   "kind": "lower bound",
+   "printed": "0.006064",
+   "source": "uni/seatB_allk/part3_delta.json 400_256.pts.3",
+   "what": "Delta: true pull minus P at x = 3"
+  },
+  {
+   "ball_lower": "0.0592571030042794342442",
+   "kind": "lower bound",
+   "printed": "0.059257",
+   "source": "uni/seatB_allk/part3_delta.json 400_256.pts.10",
+   "what": "Delta: true pull minus P at x = 10"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "0.4910386...",
+   "source": "uni/cc_allk/allk_results.json D.8",
+   "what": "c(14, 1) control"
+  },
+  {
+   "kind": "truncation (ball inside [t, t + 1e-7))",
+   "printed": "0.4784556...",
+   "source": "uni/cc_allk/allk_results.json D.8",
+   "what": "c(60, 1) control"
+  }
+ ],
+ "delta_bound": "0.49201",
+ "delta_excess": {
+  "0": "0.000688",
+  "1": "0.001286",
+  "10": "0.059257",
+  "3": "0.006064"
+ },
+ "e_D": "0.0032346",
+ "e_G": "0.0034368",
+ "e_L": "0.0066713",
+ "e_R_all": "1.74e-23",
+ "e_R_w2": "1.37e-28",
+ "ec_bound": "0.4817",
+ "level1_control": {
+  "c_k14": "0.4910386...",
+  "c_k_last": "0.4784556...",
+  "k_range": [
+   12,
+   60
+  ]
+ },
+ "margin_min": "1.9e-6",
+ "margin_min_k": 10,
+ "unif0_min_d1": "0.0019464",
+ "unif0_n": 4005,
+ "unif0_seq_min": "-0.00258"
+}

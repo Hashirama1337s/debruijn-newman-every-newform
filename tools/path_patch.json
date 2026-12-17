@@ -1,0 +1,74 @@
+{
+ "note": "Reversible lab-path substitution; see PATCHES.md. Original strings are hex-encoded (encoded, not hidden); they are lab folder names only.",
+ "table": [
+  {
+   "id": "R1",
+   "original_hex": "443a2f5f4c4956452f454344424e2f63657274",
+   "placeholder": "../../cert",
+   "what": "lab folder of the certified kernel; the placeholder is the relative path from uni/unif0/, where the documented command runs"
+  },
+  {
+   "id": "R2",
+   "original_hex": "443a2f5f4c4956452f504f434b45544c41422f6c61622f746f6f6c732f6d656d6361702e7079",
+   "placeholder": "<MEMCAP>",
+   "what": "the lab's memory-cap launcher"
+  },
+  {
+   "id": "R3",
+   "original_hex": "443a2f5f4c4956452f454344424e2f756e69",
+   "placeholder": "<LAB>",
+   "what": "lab project folder of this lane"
+  },
+  {
+   "id": "R4",
+   "original_hex": "443a5c5c5f4c4956455c5c454344424e5c5c756e69",
+   "placeholder": "<LAB-JSON>",
+   "what": "the same lab project folder, as written inside JSON strings (escaped backslashes)"
+  }
+ ],
+ "files": {
+  "uni/unif0/results_unif0.json": {
+   "original_sha256": "9f93c1fd2f9925ecd12ae6ba7378aa6d8c935f44d6a15f9d6471945f90e75071",
+   "patched_sha256": "8eaec74364e81da0654bf46afabe728d62d05ffc19ca4a3316228f6a60e29a64",
+   "entries": {
+    "R4": 1
+   }
+  },
+  "uni/unif0/results_unif0_plant.json": {
+   "original_sha256": "3209b3a182c197f71ee95d1f85da0af8ab0a4bf03f1377a6dace268b08a33aca",
+   "patched_sha256": "f273861dba9fd86a1efe0ea721fb5e3b30631d2f6cccb67bf443c184ccf219d2",
+   "entries": {
+    "R4": 11
+   }
+  },
+  "uni/build2/certify_pull.py": {
+   "original_sha256": "ecb3dcc936100e7a8c216968b33f6ff0ec268b409156db6c4ad1bed5b1ac6e2a",
+   "patched_sha256": "cb8d22d3340cfc4cbf0addafc17248b8cd95644a99208cd92e5a20e5bbe20916",
+   "entries": {
+    "R1": 2,
+    "R2": 1
+   }
+  },
+  "uni/seatB_unif0/REPORT.md": {
+   "original_sha256": "810d4800a3709ee6ee2f02e6fb5089228352d14e7ebd0c2c6ce2900631e6d6a3",
+   "patched_sha256": "75ce718fb342f5db645e502720fdc5771ce74667cdbaf6062c90815021e67ff7",
+   "entries": {
+    "R3": 2
+   }
+  },
+  "uni/seatB_cc/REPORT.md": {
+   "original_sha256": "6b04d43e59fe69a7b72050f9428494d99b36b1119812f961e1623c2c4c02f999",
+   "patched_sha256": "2a9e1fa50f0e61940d9d11e909aff5a650a05ec52aa8a902046ef6e307c8a8b0",
+   "entries": {
+    "R3": 2
+   }
+  },
+  "uni/seatB_allk/REPORT.md": {
+   "original_sha256": "f4ff42db5bf0817b6d3dfb8f118ce2fd398f292e263c599043a0935b4a28ff7c",
+   "patched_sha256": "869a3beb12b44c43950c2e8c4e297ccfd9a3bcdc65d89750d43121e709670e69",
+   "entries": {
+    "R3": 3
+   }
+  }
+ }
+}
