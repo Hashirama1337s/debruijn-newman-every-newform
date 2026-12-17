@@ -501,7 +501,7 @@ been externally refereed: not yet reviewed by a human expert. No step is kernel-
   sum of Part II, section 7.3. *Ceiling:* a tolerance exponent and a first statement for Maass forms near 0.49.
 - **Symmetric powers of level-one forms, and a degree ceiling.** Sym^m of a level-one form has conductor 1; each step in
   m adds a Gamma factor (more pull) but the coefficient bound grows like the (m+1)-fold divisor function (more noise).
-  At some degree the noise should win. *Status:* open as far as our dated search found (2026-12-17; arXiv and Zenodo,
+  At some degree the noise should win. (Correction, 2026-12-17: true only at a fixed measuring height; with the height rising with the degree the noise did not win up to m = 20000. See [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers#a-correction-to-our-earlier-release).) *Status:* open as far as our dated search found (2026-12-17; arXiv and Zenodo,
   de Bruijn-Newman with symmetric power). *Start here:* the tail sums of Part II, section 7.3 with d replaced by
   d_{m+1}. *Ceiling:* a threshold degree and a few small-degree bounds, the first beyond degree 2 by this route.
 - **Hilbert modular forms: from a conductor floor to a discriminant floor.** Over a totally real field of degree n the
