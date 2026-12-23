@@ -100,7 +100,7 @@ This is a first uniform bound for holomorphic newforms of trivial character (deg
 - **No statement** for nontrivial character, odd weight, half-integral weight or Maass forms. Delta is the worst case among holomorphic newforms only: a hand estimate for the first level-1 Maass form gives about 0.4937, above Delta's value (UNTESTED, not claimed).
 - **Not the natural hypothesis, perhaps.** The proof uses real coefficients (a self-dual L-function); whether "trivial character" can be replaced by "real coefficients" is an untested reading and is not claimed.
 - **Not "first" without the date.** The prior-art gate found no explicit bound below 1/2 for Delta, for any weight >= 4, or uniformly (arXiv, Zenodo, citation trails, to 2026-12-16). That is a search floor, not a proof of absence.
-- **Refereeing.** The proof was read by internal hostile referee seats only (six reports, no item left broken). It has not been externally refereed.
+- **Refereeing.** The proof was read by internal strict referee seats only (six reports, no item left broken). It has not been externally refereed.
 
 ### I.4 Credits
 
@@ -358,7 +358,7 @@ The sign eps is used as follows. (I4): the kernel is i Phi instead of Phi. (F3):
 
 ### 12. Status and sources
 
-Read by internal hostile referee seats: qualitative chain and Lemma S (report 1); C0-C3 (reports 2 and 5); Lemma L at weight 2 (reports 3 and 4); the whole weight-2 chain including eps = -1 (report 5, 13 of 13 items hold); the all-weight extension (report 6, no item broken).
+Read by internal strict referee seats: qualitative chain and Lemma S (report 1); C0-C3 (reports 2 and 5); Lemma L at weight 2 (reports 3 and 4); the whole weight-2 chain including eps = -1 (report 5, 13 of 13 items hold); the all-weight extension (report 6, no item broken).
 All requested fixes are applied here, including: the bridge condition is eta >= sqrt5 y (an earlier working note printed 5y); the absence of an exponential factor in (3.1) is by genus 0; the growth of 1/Gamma in 7.5(b) is written out at integer abscissa.
 One difference from the refereed working text: in step (Z2) of Proposition Z' the crude strip bound is now deduced from the Claim of 7.5(b) instead of a contour shift; the statement used downstream is unchanged, and this substitution was refereed by referee7 (HOLDS).
 Not externally refereed. External statements used: Deligne; Atkin-Lehner (cited, not opened); de Bruijn/Dobner (opened); Stirling with remainder (DLMF 5.11); LMFDB levels (opened).
@@ -474,14 +474,14 @@ The independent seat also found that an uncertified float table for e_G in a wor
 2. **All weights k >= 12 rest on a monotonicity argument** (psi increasing; error factors decreasing in the Gamma shift), read by one referee seat and spot-checked numerically to shift 201/2. It is short, and it is the step that turns six computations into a statement about infinitely many weights.
 3. **The strip bound by the maximum principle** (proof section 7.5(b)) is new in this work; one referee seat read it (holds, with a wording fix now applied) and checked it numerically for Delta (ratio at most 0.18 against the claimed 1).
 4. **One substitution, refereed by referee7 (HOLDS):** in Proposition Z' the crude strip bound is now taken from that same maximum-principle claim instead of a contour shift. Only existence of a zero-free region far out is used.
-5. **Refereeing is internal.** Six hostile internal reports; no external referee.
+5. **Refereeing is internal.** Six strict internal reports; no external referee.
 6. **Prior art is a search floor.** Gate OPEN as of 2026-12-16 for the all-weight bound, for Delta and per weight; that is absence in arXiv, Zenodo and citation trails, not proof of absence.
 
 ## Methods and review status
 
 The theorem is a written proof plus certified computation. The proof text, the computation specs, the instruments,
-the independent second implementations and the hostile referee reports were produced with AI assistance, working under
-sealed, pre-registered pass/fail bars and directed by the authors. The proof was read by seven internal hostile referee
+the independent second implementations and the strict referee reports were produced with AI assistance, working under
+sealed, pre-registered pass/fail bars and directed by the authors. The proof was read by seven internal strict referee
 rounds (six on the mathematics, no item left broken, and one on this release text, whose fixes are applied). It has not
 been externally refereed: not yet reviewed by a human expert. No step is kernel-checked in a proof assistant.
 
@@ -501,7 +501,7 @@ been externally refereed: not yet reviewed by a human expert. No step is kernel-
   sum of Part II, section 7.3. *Ceiling:* a tolerance exponent and a first statement for Maass forms near 0.49.
 - **Symmetric powers of level-one forms, and a degree ceiling.** Sym^m of a level-one form has conductor 1; each step in
   m adds a Gamma factor (more pull) but the coefficient bound grows like the (m+1)-fold divisor function (more noise).
-  At some degree the noise should win. (Correction, 2026-12-17: true only at a fixed measuring height; with the height rising with the degree the noise did not win up to m = 20000. See [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers#a-correction-to-our-earlier-release).) *Status:* open as far as our dated search found (2026-12-17; arXiv and Zenodo,
+  At some degree the noise should win. (Correction, 2026-12-17: true only at a fixed measuring height; with the height rising with the degree the noise did not take over up to m = 20000. See [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers#a-correction-to-our-earlier-release).) *Status:* open as far as our dated search found (2026-12-17; arXiv and Zenodo,
   de Bruijn-Newman with symmetric power). *Start here:* the tail sums of Part II, section 7.3 with d replaced by
   d_{m+1}. *Ceiling:* a threshold degree and a few small-degree bounds, the first beyond degree 2 by this route.
 - **Hilbert modular forms: from a conductor floor to a discriminant floor.** Over a totally real field of degree n the

@@ -182,7 +182,7 @@ route (point counting and a Mellin route for 11a; an own heat-time grid and own 
 polygamma through the Hurwitz zeta function and Delta's true pull from tau(n) for the all-weight case). All compared
 values agree; their reports, with what each seat saw before computing, are in `uni/seatB_*/REPORT.md`.
 
-**Referees.** Six internal hostile referee rounds read the proof and the computations, and a seventh read this release
+**Referees.** Six internal strict referee rounds read the proof and the computations, and a seventh read this release
 text; no item was left broken, and every fix they asked for is applied.
 
 **Reproduce.** [REPRODUCE.md](REPRODUCE.md): `python tools/reproduce.py` checks every pin, reruns the two constant
@@ -223,7 +223,7 @@ yields no explicit value (our reading of Section 6).
 before it ran, all three held. Six cases (the smallest level of each weight 2 to 10, and Delta) are computed; every
 weight from 12 upward follows from the Delta case by a written argument, not by more computing. Three independent
 recomputations from the written definitions agree (one of them had seen the hand values and says so). Six internal
-hostile referee rounds on the proof and computations, and a seventh on the release text, found no broken step. The slips stay on the record: before the scored weight-2 run, a planted
+strict referee rounds on the proof and computations, and a seventh on the release text, found no broken step. The slips stay on the record: before the scored weight-2 run, a planted
 test run exposed some of its pieces (closed formulas, nothing tunable); one unsealed cross-check read false and was
 overridden because the values it compared against used looser constants; and 18 toy-model flags are false exactly at
 the equality case, where the scored item still holds. Not yet reviewed by a human expert.
@@ -233,7 +233,7 @@ at 0.4921. The method is honest about its limit: for the smallest forms it canno
 because the crowd's pull, measured from far away, is only so strong. Careful work on one form at a time does better
 (0.449938 for the curve 11a, in our earlier release).
 
-## How we would attack the next level
+## How we would take the next step
 
 The next question is what the method truly needs. The proof uses the character only through real coefficients and the
 functional equation, and the coefficients only through |lambda(n)| <= d(n) at Re s = 9. So the natural next family is
@@ -261,7 +261,7 @@ per-case run of the section C formulas at those (k, N) before computing. Open co
   Part II, section 7.3. *Ceiling:* a tolerance exponent and a first statement for Maass forms near 0.49.
 - **Symmetric powers of level-one forms, and a degree ceiling.** Sym^m of a level-one form has conductor 1; each step in
   m adds a Gamma factor (more pull) but the coefficient bound grows like the (m+1)-fold divisor function (more noise).
-  At some degree the noise should win. (Correction, 2026-12-17: true only at a fixed measuring height; with the height rising with the degree the noise did not win up to m = 20000. See [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers#a-correction-to-our-earlier-release).) *Status:* open as far as our dated search found (2026-12-17; arXiv and Zenodo,
+  At some degree the noise should win. (Correction, 2026-12-17: true only at a fixed measuring height; with the height rising with the degree the noise did not take over up to m = 20000. See [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers#a-correction-to-our-earlier-release).) *Status:* open as far as our dated search found (2026-12-17; arXiv and Zenodo,
   de Bruijn-Newman with symmetric power). *Start here:* the tail sums of paper Part II, section 7.3 with d replaced by
   d_{m+1}. *Ceiling:* a threshold degree and a few small-degree bounds, the first beyond degree 2 by this route.
 - **Hilbert modular forms: from a conductor floor to a discriminant floor.** Over a totally real field of degree n the
@@ -308,7 +308,7 @@ it was read: [CITED-WORKS.tsv](CITED-WORKS.tsv).
 - The evidence instrument `uni/build2/certify_pull.py` ships with one lab path replaced by a relative one (PATCHES.md);
   a rerun of the full evidence bar takes about an hour and is not part of the quick reproduce.
 - Method: the proof, the computation specs, the instruments, the independent recomputations and the referee rounds were
-  done by the authors with AI assistance, under pass/fail bars sealed before each run; checked by internal hostile
+  done by the authors with AI assistance, under pass/fail bars sealed before each run; checked by internal strict
   referee rounds and three independent second implementations (none fully blind; exposures disclosed in paper.md); not yet reviewed by a human expert.
 
 ## License
