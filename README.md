@@ -1,6 +1,7 @@
 # A heat dial for every holomorphic newform of trivial character: one bound below 1/2
 
-**Warm the L-function of any holomorphic newform of trivial character with the heat equation, and every zero is on one line by the dial setting 0.4921: one number for infinitely many functions, where the classical guarantee from 1950 is 1/2. For elliptic curves the number is 0.4817; for Ramanujan's Delta, the hardest case, 0.49201. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.**
+**One number for infinitely many functions: warm the L-function of any holomorphic newform of trivial character, and all its zeros line up by dial setting 0.4921. Since 1950 the guarantee had been 1/2.**
+![One dial for infinitely many: Warm any trivial-character newform: its zeros are all in line by here. 0.4921, at most, where 1950 gave 1/2.](brand/header.svg)
 
 [![DOI 10.5281/zenodo.25314965](brand/doi.svg)](https://doi.org/10.5281/zenodo.25314965) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
@@ -8,57 +9,31 @@ Moki & Julio · 2026 · v1.0.1
 
 **Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **DOI** [10.5281/zenodo.25314965](https://doi.org/10.5281/zenodo.25314965)
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | One bound, 0.4921, for the whole infinite family. For every elliptic curve over the rationals it is 0.4817. |
+| **How sure we are** | Proved, with every constant certified under rules sealed before the runs. Not yet reviewed by a human expert. |
+| **Still open** | The best value for any single function. Nothing here bears on the Riemann hypothesis. |
+
 ## In plain words
 
-**The question.** Mathematicians attach to many objects (prime numbers, elliptic curves, modular forms) a function
-called an L-function. Its special points, the zeros, are like the notes the object plays, and the Riemann hypothesis and
-its cousins say that all the notes lie on one straight line. Nobody can prove that yet for the functions here. In 1950
-N. G. de Bruijn asked a gentler question. Put the function on a dial that "warms" it, in the sense of the heat equation
-that spreads warmth through a metal bar. He proved that at dial setting 1/2 every note is on the line, for every such
-function. How far below 1/2 can that guarantee go? The smallest setting that works is the function's de Bruijn-Newman
-constant; if the Riemann hypothesis holds for it, the answer is 0 or below.
+**The question.** Mathematicians attach a function to many objects, such as elliptic curves and modular forms. Its zeros are like the notes the object plays, and the Riemann hypothesis and its cousins say they all lie on one line. Nobody can prove that here. So we ask how much you must "warm" the function, the way heat spreads through metal, before every note is on the line. The smallest setting that works is called the de Bruijn-Newman constant. De Bruijn's 1950 answer is 1/2 at most. Can we promise less, for all of them at once?
 
-**The analogy.** Picture the notes that are off the line as balls hanging above and below a floor, in mirror pairs.
-Warming makes every ball pull every other ball toward the floor. De Bruijn watched the highest ball and counted only the
-pull of its own mirror image, directly beneath it; that alone brings it down by dial setting 1/2. But the whole crowd
-pulls the highest ball downward too. Weigh the crowd, and you can promise an earlier landing.
+**The analogy.** Picture the stray notes as balls floating above and below a floor, in mirror pairs. Warming makes every ball pull on every other. De Bruijn counted only the pull between the highest ball and its own mirror image. But the whole crowd is pulling too. Weigh the crowd, and you can promise an earlier landing.
 
-**The surprise.** You can weigh the crowd without seeing any of it. Climb far above all the balls, to height 17, where
-the function is a simple, well-behaved sum. Up there the total pull is read off from two things only: the size of the
-object (its level) and a standard factor set by its weight. The unknown individual notes change the reading by less
-than 0.01, on a reading that is never below 0.8. A short bridge argument carries the reading back down to the highest
-ball. Because the reading needs only level and weight, it works for every holomorphic newform of trivial character at
-once, and the weakest pull belongs to the smallest object of all, Ramanujan's Delta. A second surprise: one size
-estimate in the middle strip got worse as the weight grew; it was replaced by a three-line argument (a well-behaved
-function on a strip is largest on its edges) that works for every weight.
+**The surprise.** You can weigh the crowd without seeing it. Measured from far enough away, its pull depends almost entirely on two simple facts about the object, its level and its weight. So one measurement covers infinitely many functions, and the hardest case for our method is a famous one: Ramanujan's Delta.
 
-**What nobody knew.** As far as our dated search found (arXiv, Zenodo and citation trails, to 2026-12-16), nobody had
-published an explicit bound below 1/2 for Ramanujan's Delta, for any weight above 2, or for all of these forms together;
-for every one of them the 1950 value 1/2 stood. That search is a floor, not proof of absence. That some number below 1/2
-exists for each single form was known in substance (Ki, Kim and Lee, 2009), but their argument is not effective and
-yields no explicit value (our reading of Section 6).
+**What nobody knew.** As far as our dated search found, nobody had published a number below 1/2 for Delta, or for this whole family together.
 
-**Where we are.** Proved: a written proof plus three certified computations, each under a pass/fail bar sealed (hashed)
-before it ran, all three held. Six cases (the smallest level of each weight 2 to 10, and Delta) are computed; every
-weight from 12 upward follows from the Delta case by a written argument, not by more computing. Three independent
-recomputations from the written definitions agree (one of them had seen the hand values and says so). Six internal
-hostile referee rounds on the proof and computations, and a seventh on the release text, found no broken step. The slips stay on the record: before the scored weight-2 run, a planted
-test run exposed some of its pieces (closed formulas, nothing tunable); one unsealed cross-check read false and was
-overridden because the values it compared against used looser constants; and 18 toy-model flags are false exactly at
-the equality case, where the scored item still holds. Not yet reviewed by a human expert.
+**Where we are.** Proved: a written proof plus three certified computations, all sealed in advance, and all three held. Three independent recomputations agree.
 
-**Why it matters.** The dial turns a yes-or-no question (are all the notes on the line?) into a measurement (how much
-warming is needed?). A measurement can be improved step by step, and each improvement is a true theorem about
-infinitely many objects at once. For more than seventy years the best explicit uniform reading we could find stood at
-exactly 1/2; it now stands at 0.4921, with the route written down so that anyone can check it and push further.
+**Why it matters.** The dial turns a yes-or-no question into a measurement that can be improved step by step, and each step is a theorem about infinitely many objects.
 
-**Magic-trick line.** Take any one of infinitely many modular forms without knowing which one: we can still promise how
-soon its hidden notes fall into line when you warm it up, and we never look at a single note.
+**Magic-trick line.** Pick any one of infinitely many modular forms and don't tell us which. We can still promise how soon its zeros fall into line, without looking at one.
 
-**Ceiling line.** 1/2 is the 1950 guarantee; 0 is what the Riemann hypothesis for these L-functions would give; we sit
-at 0.4921. The method is honest about its limit: for the smallest forms it cannot do much better than 0.48 to 0.49,
-because the crowd's pull, measured from far away, is only so strong. Careful work on one form at a time does better
-(0.449938 for the curve 11a, in our earlier release).
+**Ceiling line.** 0 is what the Riemann hypothesis for these functions would give, and we are at 0.4921. Working on one function at a time does better: 0.449938 for the elliptic curve 11a, in our earlier release.
 
 If you want to build on this: the two certified error constants in [uni/cc/verdict_cc.json](uni/cc/verdict_cc.json)
 hold for every Gamma shift at least 19/2 and every conductor with positive pull, so a new family needs only its own
@@ -221,6 +196,41 @@ Every pre-registered test of this release is listed with its ledger verdict: [SC
 constants, HOLD), [scorecards/CC/SCORECARD.md](scorecards/CC/SCORECARD.md) (weight-2 constants, HOLD, with the disclosed
 slip) and [scorecards/UNIF0/SCORECARD.md](scorecards/UNIF0/SCORECARD.md) (evidence bar, HOLD). Three sealed tests, three
 held, none failed, none void.
+
+## The longer story
+
+The short version above leaves out details, credits and exact search dates. Here they are in full.
+
+**The claim in full.** Warm the L-function of any holomorphic newform of trivial character with the heat equation, and every zero is on one line by the dial setting 0.4921: one number for infinitely many functions, where the classical guarantee from 1950 is 1/2. For elliptic curves the number is 0.4817; for Ramanujan's Delta, the hardest case, 0.49201. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.
+
+**The surprise.** You can weigh the crowd without seeing any of it. Climb far above all the balls, to height 17, where
+the function is a simple, well-behaved sum. Up there the total pull is read off from two things only: the size of the
+object (its level) and a standard factor set by its weight. The unknown individual notes change the reading by less
+than 0.01, on a reading that is never below 0.8. A short bridge argument carries the reading back down to the highest
+ball. Because the reading needs only level and weight, it works for every holomorphic newform of trivial character at
+once, and the weakest pull belongs to the smallest object of all, Ramanujan's Delta. A second surprise: one size
+estimate in the middle strip got worse as the weight grew; it was replaced by a three-line argument (a well-behaved
+function on a strip is largest on its edges) that works for every weight.
+
+**What nobody knew.** As far as our dated search found (arXiv, Zenodo and citation trails, to 2026-12-16), nobody had
+published an explicit bound below 1/2 for Ramanujan's Delta, for any weight above 2, or for all of these forms together;
+for every one of them the 1950 value 1/2 stood. That search is a floor, not proof of absence. That some number below 1/2
+exists for each single form was known in substance (Ki, Kim and Lee, 2009), but their argument is not effective and
+yields no explicit value (our reading of Section 6).
+
+**Where we are.** Proved: a written proof plus three certified computations, each under a pass/fail bar sealed (hashed)
+before it ran, all three held. Six cases (the smallest level of each weight 2 to 10, and Delta) are computed; every
+weight from 12 upward follows from the Delta case by a written argument, not by more computing. Three independent
+recomputations from the written definitions agree (one of them had seen the hand values and says so). Six internal
+hostile referee rounds on the proof and computations, and a seventh on the release text, found no broken step. The slips stay on the record: before the scored weight-2 run, a planted
+test run exposed some of its pieces (closed formulas, nothing tunable); one unsealed cross-check read false and was
+overridden because the values it compared against used looser constants; and 18 toy-model flags are false exactly at
+the equality case, where the scored item still holds. Not yet reviewed by a human expert.
+
+**Ceiling line.** 1/2 is the 1950 guarantee; 0 is what the Riemann hypothesis for these L-functions would give; we sit
+at 0.4921. The method is honest about its limit: for the smallest forms it cannot do much better than 0.48 to 0.49,
+because the crowd's pull, measured from far away, is only so strong. Careful work on one form at a time does better
+(0.449938 for the curve 11a, in our earlier release).
 
 ## How we would attack the next level
 
