@@ -1,6 +1,7 @@
 # A heat dial for every holomorphic newform of trivial character: one bound below 1/2
 
 **One number for infinitely many functions: warm the L-function of any holomorphic newform of trivial character, and all its zeros line up by dial setting 0.4921. Since 1950 the guarantee had been 1/2.**
+
 ![One dial for infinitely many: Warm any trivial-character newform: its zeros are all in line by here. 0.4921, at most, where 1950 gave 1/2.](brand/header.svg)
 
 [![DOI 10.5281/zenodo.25314965](brand/doi.svg)](https://doi.org/10.5281/zenodo.25314965) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
